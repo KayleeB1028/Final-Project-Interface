@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+	<h1>Stories of Corruption</h1>
+	<meta charset="UTF-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+	<title>Book Project</title>
+	<link rel="stylesheet" type="text/css" href="./Book Project_files/normalize.css" />
+	<link rel="stylesheet" type="text/css" href="./Book Project_files/demo.css" />
+	<link rel="stylesheet" type="text/css" href="./Book Project_files/bookblock.css" />
+	<link rel="stylesheet" type="text/css" href="./Book Project_files/component.css" />
+	<script src="./Book Project_files/modernizr.custom.js"></script>
+	<style>
+		html body h1,
+html body .codrops-header h1 {
+	display: block !important;
+	width: 100% !important;
+	text-align: center !important;
+	font-size: clamp(2.5rem, 6vw, 4.5rem) !important;
+	line-height: 1.15 !important;
+	margin: 36px auto 16px auto !important;
+	padding: 0 20px !important;
+	box-sizing: border-box !important;
+}
+.bb-custom-side,
+.bb-custom-side.page-layout-3 {
+	container-type: inline-size !important;
+	padding: 45px 40px !important;
+	box-sizing: border-box !important;
+	display: flex !important;
+	flex-direction: column !important;
+	justify-content: flex-start !important;
+}
+
+.bb-custom-side > div,
+.bb-custom-side.page-layout-3 > div {
+	width: 100% !important;
+	max-width: none !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.bb-custom-side p,
+.bb-custom-side.page-layout-3 p {
+	font-size: clamp(1.05rem, 3.2cqi, 1.65rem) !important;
+	line-height: 1.55 !important;
+	width: 100% !important;
+	max-width: none !important;
+	margin: 0 0 1em 0 !important;
+	text-align: left !important;
+}
+
+.bb-custom-side p:last-child {
+	margin-bottom: 0 !important;
+}
+.page {
+  container-type: inline-size;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+  padding: 6% 8%; 
+  box-sizing: border-box;
+  height: 100%;
+  overflow: hidden;
+}
+
+.page p {
+  font-size: clamp(1.1rem, 3.6cqi, 1.85rem);
+  line-height: 1.55;
+  width: 100%;
+  max-width: none; 
+  margin: 0;
+}
+	html body #scroll-wrap,
+	html body #scroll-wrap .main,
+	html body #scroll-wrap #bookshelf.bookshelf {
+		width: 100% !important;
+		max-width: 1200px !important;
+		margin: 0 auto !important;
+		box-sizing: border-box !important;
+	}
+	html body #scroll-wrap #bookshelf.bookshelf {
+		display: flex !important;
+		flex-wrap: wrap !important;
+		justify-content: flex-start !important;
+		align-items: flex-end !important;
+		gap: 75px 36px !important;
+		padding: 50px 30px 70px !important;
+	}
+	html body #scroll-wrap #bookshelf.bookshelf figure {
+		width: 220px !important;
+		min-width: 200px !important;
+		max-width: 240px !important;
+		margin: 0 !important;
+		padding: 0 0 16px 0 !important;
+		position: relative !important;
+		display: flex !important;
+		flex-direction: column !important;
+		align-items: center !important;
+		text-align: center !important;
+		float: none !important;
+	}
+	html body #scroll-wrap #bookshelf.bookshelf figure::before {
+		content: "" !important;
+		display: block !important;
+		position: absolute !important;
+		left: -24px !important;
+		right: -24px !important;
+		top: 308px !important; 
+		height: 18px !important;
+		background: linear-gradient(180deg, #a46b39 0%, #7d4c23 65%, #523012 100%) !important;
+		border-radius: 3px !important;
+		box-shadow:
+			0 10px 18px rgba(0, 0, 0, 0.3),
+			inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+		z-index: 1 !important;
+		pointer-events: none !important;
+	}
+	html body #scroll-wrap #bookshelf.bookshelf figure .perspective {
+		position: relative !important;
+		z-index: 2 !important;
+		margin: 0 auto 22px auto !important;
+		filter: drop-shadow(0 6px 6px rgba(0, 0, 0, 0.35));
+	}
+	html body #scroll-wrap #bookshelf.bookshelf figure .buttons,
+	html body #scroll-wrap #bookshelf.bookshelf figure figcaption {
+		position: relative !important;
+		z-index: 2 !important;
+		width: 100% !important;
+	}
+	#bookshelf figure {
+		position: relative !important;
+		margin: 0 !important;
+		padding-bottom: 18px !important;
+		display: flex !important;
+		flex-direction: column !important;
+		align-items: center !important;
+	}
+	#bookshelf figure::after {
+		content: "" !important;
+		position: absolute !important;
+		left: -28px !important;
+		right: -28px !important;
+		bottom: 84px !important; 
+		height: 16px !important;
+		background: linear-gradient(180deg, #9c6638 0%, #7a4b24 65%, #563215 100%) !important;
+		border-radius: 2px !important;
+		box-shadow:
+			0 8px 16px rgba(0, 0, 0, 0.28),
+			inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+		z-index: 0 !important;
+		pointer-events: none !important;
+	}
+	#bookshelf figure .perspective {
+		position: relative !important;
+		z-index: 2 !important;
+		margin-bottom: 16px !important;
+		filter: drop-shadow(0 6px 6px rgba(0, 0, 0, 0.35));
+	}
+	#bookshelf figure .buttons,
+	#bookshelf figure figcaption {
+		position: relative !important;
+		z-index: 2 !important;
+	}
+	.bb-custom-wrapper,
+	.bb-bookblock {
+		border-color: #9b1818 !important;
+	}
+	.bb-bookblock::after,
+	.bb-custom-wrapper::after,
+	.bb-item::after,
+	.bb-custom-side::before,
+	.bb-custom-side::after {
+		display: none !important;
+		content: none !important;
+		background: none !important;
+	}
+	.bb-custom-side {
+		background: #fff !important;
+		background-image: none !important;
+	}
+	.bb-custom-side:first-child {
+		border-right: 1px solid rgba(0, 0, 0, 0.35) !important;
+		box-shadow:
+			inset -2px 0 3px rgba(0, 0, 0, 0.25),
+			inset -12px 0 18px -8px rgba(0, 0, 0, 0.14),
+			inset -30px 0 35px -25px rgba(0, 0, 0, 0.06) !important;
+	}
+	.bb-custom-side:last-child {
+		border-left: 1px solid rgba(0, 0, 0, 0.15) !important;
+		box-shadow:
+			inset 2px 0 3px rgba(255, 255, 255, 0.8),
+			inset 12px 0 18px -8px rgba(0, 0, 0, 0.16),
+			inset 30px 0 35px -25px rgba(0, 0, 0, 0.06) !important;
+	}
+	#bookshelf .book,
+	#bookshelf .book .cover,
+	#bookshelf .book .front,
+	#bookshelf .book .inner {
+		transition: transform 0.65s cubic-bezier(0.25, 1, 0.5, 1) !important;
+	}
+	#bookshelf .book {
+		cursor: pointer;
+	}
+	.bb-custom-wrapper {
+		transform: scale(0.86);
+		transition: opacity 0.45s ease, visibility 0.45s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
+	}
+	.bb-custom-wrapper.show {
+		transform: scale(1);
+	}
+	.bb-custom-wrapper {
+		display: block !important;
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		z-index: 9999;
+		background: #fff;
+		opacity: 0;
+		visibility: hidden;
+		pointer-events: none;
+		transition: opacity 0.4s ease, visibility 0.4s ease;
+	}
+	.bb-custom-wrapper.show {
+		opacity: 1 !important;
+		visibility: visible !important;
+		pointer-events: auto !important;
+	}
+	.bb-bookblock {
+		width: 100%;
+		height: 100%;
+		position: relative;
+		perspective: 2500px;
+		overflow: hidden;
+	}
+	.bb-bookblock .bb-item {
+		display: none;
+		width: 100%;
+		height: 100%;
+		position: absolute;
+		top: 0;
+		left: 0;
+	}
+	.bb-bookblock .bb-item.active-spread {
+		display: flex !important;
+	}
+	.bb-custom-side {
+		width: 50%;
+		height: 100%;
+		overflow-y: auto;
+		padding: 60px 55px;
+		box-sizing: border-box;
+		background: #fff;
+		position: relative;
+	}
+	.bb-custom-side:first-child {
+		border-right: 1px solid rgba(0, 0, 0, 0.22);
+		box-shadow:
+			inset -1px 0 2px rgba(0, 0, 0, 0.28),
+			inset -8px 0 14px -6px rgba(0, 0, 0, 0.14),
+			inset -24px 0 30px -18px rgba(0, 0, 0, 0.06);
+	}
+	.bb-custom-side:last-child {
+		border-left: 1px solid rgba(0, 0, 0, 0.12);
+		box-shadow:
+			inset 2px 0 3px rgba(255, 255, 255, 0.7),
+			inset 10px 0 16px -6px rgba(0, 0, 0, 0.16),
+			inset 26px 0 32px -18px rgba(0, 0, 0, 0.06);
+	}
+	.bb-custom-side:last-child {
+		box-shadow: inset 20px 0 35px -15px rgba(0, 0, 0, 0.14);
+	}
+	.page-flip-leaf {
+		position: absolute;
+		top: 0;
+		width: 50%;
+		height: 100%;
+		transform-style: preserve-3d;
+		transition: transform 0.75s cubic-bezier(0.645, 0.045, 0.355, 1);
+		z-index: 50;
+		pointer-events: none;
+	}
+	.page-flip-leaf.flip-forward {
+		left: 50%;
+		transform-origin: left center;
+	}
+	.page-flip-leaf.flip-backward {
+		left: 0;
+		transform-origin: right center;
+	}
+	.bb-custom-side:last-child > div:has(img) {
+		width: 100%;
+		height: 100%;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: 20px;
+	}
+	.bb-custom-side:last-child > div:not(:has(img)) {
+		display: block;
+	}
+	.bb-custom-side img {
+		max-width: 100%;
+		max-height: 45%;
+		width: auto;
+		height: auto;
+		object-fit: contain;
+		display: block;
+	}
+	.page-flip-face {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		backface-visibility: hidden;
+		background: #fff;
+		overflow: hidden;
+	}
+	.page-flip-face .bb-custom-side {
+		width: 100% !important;
+		height: 100% !important;
+	}
+	.page-flip-back {
+		transform: rotateY(180deg);
+	}
+	.page-flip-face::after {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background: linear-gradient(90deg, rgba(0,0,0,0.08), rgba(0,0,0,0.02) 40%, rgba(0,0,0,0.12));
+		opacity: 0;
+		transition: opacity 0.375s ease;
+		pointer-events: none;
+	}
+	.page-flip-leaf.is-turning .page-flip-face::after {
+		opacity: 1;
+	}
+	#bookshelf .book .front,
+	#bookshelf .book .cover,
+	#bookshelf figure .book[data-book] .front,
+	#bookshelf figure .book[data-book] .cover {
+		background: linear-gradient(90deg, rgba(0, 0, 0, 0.25) 0%, rgba(255, 255, 255, 0.1) 15%, rgba(0, 0, 0, 0) 100%), #b71c1c !important;
+		background-color: #b71c1c !important;
+	}
+	#bookshelf .book .cover::before,
+	#bookshelf figure .book[data-book] .cover::before {
+		background: #8e1515 !important;
+	}
+	#bookshelf .book .inner-left,
+	#bookshelf .book .inner-right,
+	#bookshelf figure .book[data-book] .inner-left,
+	#bookshelf figure .book[data-book] .inner-right {
+		background-color: #9b1818 !important;
+	}
+.bb-custom-side.page-layout-3:last-child > div:has(img:only-child) {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+.bb-custom-side.page-layout-3:last-child > div:has(img:only-child) img {
+  width: 80% !important;
+  max-width: 450px !important;
+  max-height: 75% !important;
+  height: auto !important;
+  object-fit: contain !important;
+  margin: auto !important;
+}
+html body .bb-custom-wrapper nav {
+	position: fixed !important;
+	top: 20px !important;
+	right: 25px !important;
+	z-index: 10001 !important;
+}
+html body .bb-custom-wrapper nav .bb-nav-prev,
+html body .bb-custom-wrapper nav .bb-nav-next {
+	display: none !important;
+}
+html body .bb-custom-wrapper nav .bb-nav-close {
+	display: inline-block !important;
+	visibility: visible !important;
+	opacity: 1 !important;
+	pointer-events: auto !important;
+	cursor: pointer !important;
+}
+html body .bb-custom-wrapper .bb-custom-side.page-layout-3:last-child > div {
+	display: flex !important;
+	flex-direction: column !important;
+	justify-content: center !important;
+	align-items: center !important;
+	height: 100% !important;
+	width: 100% !important;
+}
+
+html body .bb-custom-wrapper .bb-custom-side.page-layout-3:last-child img:only-child {
+	width: 85% !important;
+	max-width: 480px !important;
+	max-height: 80% !important;
+	height: auto !important;
+	object-fit: contain !important;
+	margin: auto !important;
+}
+html body #scroll-wrap #bookshelf.bookshelf {
+	display: grid !important;
+	grid-template-columns: repeat(3, minmax(180px, 240px)) !important;
+	justify-content: center !important;
+	align-items: start !important; 
+	gap: 65px 40px !important;
+	padding: 50px 30px 70px !important;
+	width: 100% !important;
+	max-width: 1100px !important;
+	margin: 0 auto !important;
+}
+html body #scroll-wrap #bookshelf.bookshelf figure {
+	width: 100% !important;
+	min-width: 0 !important;
+	max-width: none !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	display: flex !important;
+	flex-direction: column !important;
+	align-items: center !important;
+	text-align: center !important;
+	position: relative !important;
+}
+html body #scroll-wrap #bookshelf.bookshelf figure::after {
+	display: none !important;
+	content: none !important;
+}
+html body #scroll-wrap #bookshelf.bookshelf figure::before {
+	content: "" !important;
+	display: block !important;
+	position: absolute !important;
+	left: -22px !important;
+	right: -22px !important;
+	top: 298px !important;
+	height: 16px !important;
+	background: linear-gradient(180deg, #a46b39 0%, #7d4c23 65%, #523012 100%) !important;
+	border-radius: 3px !important;
+	box-shadow:
+		0 10px 18px rgba(0, 0, 0, 0.28),
+		inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+	z-index: 1 !important;
+	pointer-events: none !important;
+}
+html body #scroll-wrap #bookshelf.bookshelf figure figcaption h2 {
+	font-size: 1.35rem !important;
+	line-height: 1.3 !important;
+	margin: 10px 0 0 0 !important;
+}
+@media (max-width: 720px) {
+	html body #scroll-wrap #bookshelf.bookshelf {
+		grid-template-columns: repeat(2, minmax(150px, 220px)) !important;
+		gap: 55px 24px !important;
+	}
+}
+/* Remove the old ::before and ::after shelf attempts on figure */
+html body #scroll-wrap #bookshelf.bookshelf figure::before,
+html body #scroll-wrap #bookshelf.bookshelf figure::after {
+	display: none !important;
+	content: none !important;
+}
+</style>
+<body>
+	<script>
+		
+	document.addEventListener('DOMContentLoaded', function () {
+		var scrollWrap = document.getElementById('scroll-wrap');
+		var activeWrapper = null;
+		var activeBook = null;
+		var activePageIndex = 0;
+		var isAnimating = false;
+
+		function renderSpread(wrapper, index) {
+			var spreads = wrapper.querySelectorAll('.bb-item');
+			if (!spreads.length) return;
+
+			if (index < 0) index = 0;
+			if (index >= spreads.length) index = spreads.length - 1;
+			activePageIndex = index;
+
+			spreads.forEach(function (spread, i) {
+				spread.classList.toggle('active-spread', i === activePageIndex);
+			});
+
+			var prevBtn = wrapper.querySelector('.bb-nav-prev');
+			var nextBtn = wrapper.querySelector('.bb-nav-next');
+			if (prevBtn) prevBtn.style.visibility = (activePageIndex === 0) ? 'hidden' : 'visible';
+			if (nextBtn) nextBtn.style.visibility = (activePageIndex === spreads.length - 1) ? 'hidden' : 'visible';
+		}
+
+		function openBook(book, wrapper) {
+			if (isAnimating || !book || !wrapper) return;
+			isAnimating = true;
+			activeWrapper = wrapper;
+			activeBook = book;
+
+			renderSpread(wrapper, 0);
+
+			// Step 1: Swing the 3D cover open on the shelf
+			book.classList.add('open');
+
+			// Step 2: Zoom in toward the open pages
+			setTimeout(function () {
+				book.classList.add('view-inside');
+				if (scrollWrap) scrollWrap.classList.add('hide-overflow', 'view-full');
+			}, 260);
+
+			// Step 3: Reveal and expand the readable spread
+			setTimeout(function () {
+				wrapper.classList.add('show');
+				isAnimating = false;
+			}, 520);
+			
+		}
+
+		function closeCurrentBook(e) {
+			if (e) e.preventDefault();
+			if (isAnimating || !activeWrapper) return;
+			isAnimating = true;
+
+			var closingWrapper = activeWrapper;
+			var closingBook = activeBook;
+
+			// Step 1: Shrink and fade out the fullscreen spread back into the book
+			closingWrapper.classList.remove('show');
+
+			// Step 2: Pull back from the zoomed-in view
+			setTimeout(function () {
+				if (closingBook) closingBook.classList.remove('view-inside');
+				if (scrollWrap) scrollWrap.classList.remove('hide-overflow', 'view-full');
+			}, 300);
+
+			// Step 3: Swing the red cover shut
+			setTimeout(function () {
+				if (closingBook) closingBook.classList.remove('open');
+				activeWrapper = null;
+				activeBook = null;
+				isAnimating = false;
+			}, 520);
+		}
+
+		// Open when clicking EITHER the book cover OR "Look inside"
+		document.querySelectorAll('#bookshelf figure').forEach(function (figure) {
+			var book = figure.querySelector('.book');
+			var bookId = book ? book.getAttribute('data-book') : null;
+			var lookInsideBtn = figure.querySelector('.buttons a');
+			var wrapper = bookId ? document.getElementById(bookId) : null;
+
+			if (book && wrapper) {
+				book.addEventListener('click', function (e) {
+					e.preventDefault();
+					openBook(book, wrapper);
+				});
+			}
+
+			if (lookInsideBtn && book && wrapper) {
+				lookInsideBtn.addEventListener('click', function (e) {
+					e.preventDefault();
+					openBook(book, wrapper);
+				});
+			}
+		});
+
+		// Connect Previous, Next, and Close (X) buttons inside every book
+		document.querySelectorAll('.bb-custom-wrapper').forEach(function (wrapper) {
+			var prevBtn = wrapper.querySelector('.bb-nav-prev');
+			var nextBtn = wrapper.querySelector('.bb-nav-next');
+			var closeBtn = wrapper.querySelector('.bb-nav-close');
+
+			if (prevBtn) {
+				prevBtn.addEventListener('click', function (e) {
+					e.preventDefault();
+					renderSpread(wrapper, activePageIndex - 1);
+				});
+			}
+			if (nextBtn) {
+				nextBtn.addEventListener('click', function (e) {
+					e.preventDefault();
+					renderSpread(wrapper, activePageIndex + 1);
+				});
+			}
+			if (closeBtn) {
+				closeBtn.addEventListener('click', closeCurrentBook);
+			}
+		});
+
+		// Close on Escape key
+		document.addEventListener('keydown', function (e) {
+			if (e.key === 'Escape' && activeWrapper) {
+				closeCurrentBook();
+			}
+		});
+	});
+</script>
+	<div id="scroll-wrap" class="container">
+		<div class="main">
+			<div id="bookshelf" class="bookshelf">
+
+				<!-- 1. INTRO -->
+				<figure>
+					<div class="perspective">
+						<div class="book" data-book="book-1">
+							<div class="cover"><div class="front"></div><div class="inner inner-left"></div></div>
+							<div class="inner inner-right"></div>
+						</div>
+					</div>
+					<div class="buttons"><a href="#">Look inside</a></div>
+					<figcaption><h2>Introduction </h2></figcaption>
+					<div class="details">
+						<ul>
+							<li>Introduction to corporate corruption and pharmaceutical critique.</li>
+							<li>2 Spreads</li>
+						</ul>
+						<span class="close-details"></span>
+					</div>
+				</figure>
+
+				<!-- 2. CASE STUDY 1 -->
+				<figure>
+					<div class="perspective">
+						<div class="book" data-book="book-2">
+							<div class="cover"><div class="front"></div><div class="inner inner-left"></div></div>
+							<div class="inner inner-right"></div>
+						</div>
+					</div>
+					<div class="buttons"><a href="#">Look inside</a></div>
+					<figcaption><h2>Martin Shkreli and Daraprim</h2></figcaption>
+					<div class="details">
+						<ul>
+							<li>Summary for Case Study 1.</li>
+							<li>2 Spreads</li>
+						</ul>
+						<span class="close-details"></span>
+					</div>
+				</figure>
+
+				<!-- 3. CASE STUDY 2 -->
+				<figure>
+					<div class="perspective">
+						<div class="book" data-book="book-3">
+							<div class="cover"><div class="front"></div><div class="inner inner-left"></div></div>
+							<div class="inner inner-right"></div>
+						</div>
+					</div>
+					<div class="buttons"><a href="#">Look inside</a></div>
+					<figcaption><h2>Novartis and Bribery</h2></figcaption>
+					<div class="details">
+						<ul>
+							<li>Summary for Case Study 2.</li>
+							<li>2 Spreads</li>
+						</ul>
+						<span class="close-details"></span>
+					</div>
+				</figure>
+
+				<!-- 4. CASE STUDY 3 -->
+				<figure>
+					<div class="perspective">
+						<div class="book" data-book="book-4">
+							<div class="cover"><div class="front"></div><div class="inner inner-left"></div></div>
+							<div class="inner inner-right"></div>
+						</div>
+					</div>
+					<div class="buttons"><a href="#">Look inside</a></div>
+					<figcaption><h2>Athira and Concealed Information</h2></figcaption>
+					<div class="details">
+						<ul>
+							<li>Summary for Case Study 3.</li>
+							<li>2 Spreads</li>
+						</ul>
+						<span class="close-details"></span>
+					</div>
+				</figure>
+
+				<!-- 5. EMPTY BOOK 1 -->
+				<figure>
+					<div class="perspective">
+						<div class="book" data-book="book-5">
+							<div class="cover"><div class="front"></div><div class="inner inner-left"></div></div>
+							<div class="inner inner-right"></div>
+						</div>
+					</div>
+					<div class="buttons"><a href="#">Look inside</a></div>
+					<figcaption><h2>Systematic Enablers </h2></figcaption>
+				</figure>
+					
+					<!-- BOOK 5: SYSTEMATIC ENABLERS -->
+	<div class="bb-custom-wrapper" id="book-5">
+		<div class="bb-bookblock">
+			<div class="bb-item">
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>Corruption is maintained through political and economic structures that benefit profit over people’s welfare. Sometimes, contributions and large expenditures allow corporations to shape policies in their favor, especially when it comes to regulations. Corporations also exploit legal and ethical loopholes. Since the financial penalties for corporate misconduct are treated as predictable costs of doing business rather than a punishment, companies can just absorb settlements. This system is seen in Umbrella because the corporation embeds itself in Raccoon City’s economy, infrastructure, and government, making local authorities financially and politically dependent on the survival of the company. Raccoon City’s executives turn a blind eye to Umbrella’s weapon development to preserve funding and influence, and in the real world, regulatory gaps and financial incentives allow for similar corruption.</p>
+					</div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<img src="images-2.png"
+				</div>
+			</div>
+		</div>
+		<nav>
+			<a href="#" class="bb-nav-prev">Previous</a>
+			<a href="#" class="bb-nav-next">Next</a>
+			<a href="#" class="bb-nav-close">Close</a>
+		</nav>
+	</div>
+
+				<!-- 7. CONCLUSION -->
+				<figure>
+					<div class="perspective">
+						<div class="book" data-book="book-7">
+							<div class="cover"><div class="front"></div><div class="inner inner-left"></div></div>
+							<div class="inner inner-right"></div>
+						</div>
+					</div>
+					<div class="buttons"><a href="#">Look inside</a></div>
+					<figcaption><h2>Conclusion and Reforms</h2></figcaption>
+					<div class="details">
+						<ul>
+							<li>Closing summary and synthesis.</li>
+							<li>2 Spreads</li>
+						</ul>
+						<span class="close-details"></span>
+					</div>
+				</figure>
+
+			</div><!-- /bookshelf -->
+		</div><!-- /main -->
+	</div><!-- /container -->
+
+	<!-- BOOK 1: INTRODUCTION (2 FLIPPABLE SPREADS) -->
+	<div class="bb-custom-wrapper" id="book-1">
+		<div class="bb-bookblock">
+			<div class="bb-item">
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>For the past 30 years, Capcom’s Resident Evil has been a critique of corruption within the pharmaceutical industry, which is represented through the fictional Umbrella Corporation. While the company revolves around biomedical innovation, they suppress information about adverse clinical outcomes, hide mistakes from regulatory oversight, and prioritize the creation of bioweapons over human lives. While the game has horror elements, concealment and bribery are the main issues that mirror corruption today.</p>
+					</div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>Resident Evil has been an anti-corporate symbol because its villains mirror institutional power from large corporations. Their private labs and secret bioweapons programs operated with no real accountability, so the corporation faced no consequences after they killed millions of people. By Resident Evil 2 and 3, the political and institutional critique focused more on bribery within Raccoon City’s economy, institutions, police force, and hospitals, so that when Umbrella threatens public safety, there is not much that the average citizen can do to fight back. After Umbrella is eventually defeated and the corruption is exposed, other successors such as Tricell and The Connections take place, showing how corruption is built on systems that must be changed. The game remains relevant in how it examines this corruption as a system to fight.</p>
+					</div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>Resident Evil has been representative of anti-corporate ideals because its villains mirror institutional power from large corporations. Their private labs and secret bioweapons programs operated with no real accountability, so the corporation faced no consequences after they killed millions of people. By Resident Evil 2 and 3, the political and institutional critique focused more on bribery within Raccoon City’s economy, institutions, police force, and hospitals, so that when Umbrella threatens public safety, there is not much that the average citizen can do to fight back. After Umbrella is eventually defeated and the corruption is exposed, other successors such as Tricell and The Connections take place, showing how corruption is built on systems that must be changed. The game remains relevant in how it examines this corruption as a system to fight. </p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav>
+			<a href="#" class="bb-nav-prev">Previous</a>
+			<a href="#" class="bb-nav-next">Next</a>
+			<a href="#" class="bb-nav-close">Close</a>
+		</nav>
+	</div>
+
+	<!-- BOOK 2: CASE STUDY 1 -->
+	<!-- BOOK 2: CASE STUDY 1 -->
+	<div class="bb-custom-wrapper" id="book-2">
+		<div class="bb-bookblock">
+			<div class="bb-item">
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>One of the clearest parallels between the Umbrella Corporation and the modern pharmaceutical industry lies in how monopolies are weaponized. In 2015, Martin Shkreli acquired the rights to Daraprim, through his company Turing Pharmaceuticals. He raised the price of the medication from $13.50 to $750 a pill, which is over a 5,000% increase (Allhoff 2015). This is similar to the predatory actions of Umbrella in the game. Umbrella has unchecked power from both their development of bioorganic weapons, but also through creating a monopoly. They controlled local hospitals, bribed authority figures, and paid the local police department to keep their secrets, like Shkreli creating a monopoly on Daraprim. Both figures in the game, and Martin Shkreli, make sure that citizens are dependent on corporations for survival. In Resident Evil 3, this control is shown when the vaccine that can cure the deadly infection is used as leverage and control instead of relief. Shkreli used the same monopoly and loopholes in the American pharmaceutical market. He saw that Daraprim was essential to treating toxoplasmosis and was beneficial to immunocompromised patients, especially in people with HIV/AIDS, pregnant women, and people going through chemotherapy. The medication was already in high demand, and he weaponized distribution networks to prevent other manufacturers from reproducing it. Turing Pharmaceuticals used a closed distribution network, restricting sample access so that generic drugmakers could not legally get Daraprim. Since they don’t have the sample and can’t run tests, they can’t reproduce it, which creates a monopoly. By creating artificial scarcity and eliminating competition, Shkreli turned patients, hospitals, and public health systems into a form of revenue. Umbrella’s executive board concealed exploitation and treated people as expendable, and the Daraprim scandal is similar because it shows how modern pharmaceutical companies thrive on monopolies and gatekeeping.
+</p>
+					</div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<img src="Martin.jpg" alt="Martin Shkreli">
+						<img src="Turing.jpg" alt="Turing Pharmaceuticals">
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav>
+			<a href="#" class="bb-nav-prev">Previous</a>
+			<a href="#" class="bb-nav-next">Next</a>
+			<a href="#" class="bb-nav-close">Close</a>
+		</nav>
+	</div>
+
+	<!-- BOOK 3: CASE STUDY 2 -->
+	<!-- BOOK 3: CASE STUDY 2 -->
+	<div class="bb-custom-wrapper" id="book-3">
+		<div class="bb-bookblock">
+			<div class="bb-item">
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>Throughout the mid 2000s, Novartis, a pharmaceutical company bribed physicians to over-prescribe expensive medication. The kickback sheme included luxury travel and sponsorship for international physicians (U.S. Department of Justice 2020). The scandal ended in a $345 million settlemenet to the U.S. Department of Justice. This economic shows corruption from within. This economic control also happens in Resident Evil when Police Chief Irons and staff at the hospital use their positiions of power to protect Umbrella's interests. Similar to how Umbrella bribed local physisicians to hide effects of T-virus until the damage was irreversible, the Novartis case shows how corporations can use financial incentives to corrupt medical ethics.</p>
+					</div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<img src="Novartis.jpg" alt="Novartis Bribery Scandal">
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav>
+			<a href="#" class="bb-nav-prev">Previous</a>
+			<a href="#" class="bb-nav-next">Next</a>
+			<a href="#" class="bb-nav-close">Close</a>
+		</nav>
+	</div>
+
+	<!-- BOOK 4: CASE STUDY 3 -->
+	<!-- BOOK 4: CASE STUDY 3 -->
+	<div class="bb-custom-wrapper" id="book-4">
+		<div class="bb-bookblock">
+			<div class="bb-item">
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>In addition to bribery, there are also issues with price gouging and monopolies. In 2025, the Department of Justice had a settlement with the pharmaceutical company Athira due to their falsified research. Athira agreed to pay $4 million to resolve the False Claims Act allegations after they did not disclose that the research for its experimental Alzheimer's treatments had been altered to secure millions in federal grants (U.S. Department of Justice). Athira withheld evidence of falsifying data to protect its investors, shifting the risk onto participants in clinical trials. This cover up mirrors how the Umbrella Corporation manages research anomalies. In the game’s story, Umbrella executives hid reports of viral leaks at the Arklay Research Facility so that they did not lose military contracts and corporate funding for the T-virus and Tyrant projects. In both cases, scientific data and research is not used to improve the lives of others and is instead used to benefit executives financially. Just as Umbrella failed to report containment breaches, Athira’s failure to disclose falsified preclinical data demonstrates how hiding mistakes threatens public safety.
+						</p>
+					</div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<img src="Athira.png" alt="Athira Pharmaceuticals">
+					</div>
+				</div>
+			</div>
+			<div class="bb-item">
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<h3>Case Study 3 (Page 2)</h3>
+						<p>Add more text here.</p>
+					</div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>Add more text here.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav>
+			<a href="#" class="bb-nav-prev">Previous</a>
+			<a href="#" class="bb-nav-next">Next</a>
+			<a href="#" class="bb-nav-close">Close</a>
+		</nav>
+	</div>
+
+
+
+	<!-- BOOK 6: EMPTY BOOK 2 -->
+	<div class="bb-custom-wrapper" id="book-6">
+		<div class="bb-bookblock">
+			<div class="bb-item">
+				<div class="bb-custom-side page-layout-3">
+					<div><p></p></div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<div><p></p></div>
+				</div>
+			</div>
+		</div>
+		<nav>
+			<a href="#" class="bb-nav-prev">Previous</a>
+			<a href="#" class="bb-nav-next">Next</a>
+			<a href="#" class="bb-nav-close">Close</a>
+		</nav>
+	</div>
+
+	<!-- BOOK 7: CONCLUSION -->
+	<!-- BOOK 7: CONCLUSION -->
+	<div class="bb-custom-wrapper" id="book-7">
+		<div class="bb-bookblock">
+			<div class="bb-item">
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<p>Fighting against corruption requires reforms that can restore accountability. In the Resident Evil game franchise, taking down Umbrella relied on exposure from investigative journalists and activists such as Claire Redfield. Claire steps into the role of a journalist to uncover Umbrella’s bioweapon research, and she works alongside other journalists such as Ben Bertolucci to show the truth behind the Raccoon City zombie outbreak. Even though Umbrella bribed officials, Claire still documents and shows how public exposure can dismantle corruption. In the real world, fixing this misconduct requires transparency. By reforming drug pricing laws as well as having harsher punishments, people can be protected against fraud. It is important to empower accountability so that society can prevent others from being preyed on.</p>
+					</div>
+				</div>
+				<div class="bb-custom-side page-layout-3">
+					<div>
+						<img src="Justice.jpg" alt="">
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav>
+			<a href="#" class="bb-nav-prev">Previous</a>
+			<a href="#" class="bb-nav-next">Next</a>
+			<a href="#" class="bb-nav-close">Close</a>
+		</nav>
+	</div>
+
+</body>
+</html>
